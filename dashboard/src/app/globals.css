@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+/* Remove Dark Mode for now to match user request for White/Blue */
+body {
+  color: var(--foreground);
+  background: linear-gradient(to bottom right, #f0f7ff, #ffffff);
+  /* Light Blue to White */
+  font-family: Arial, Helvetica, sans-serif;
+  min-height: 100vh;
+}
